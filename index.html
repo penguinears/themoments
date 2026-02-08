@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Moments</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>The Moments</h1>
+    <button id="logoutBtn" class="hidden">Logout</button>
+  </header>
+
+  <main id="app">
+    <!-- Auth Screen -->
+    <section id="authSection">
+      <h2>Welcome</h2>
+      <input id="email" type="email" placeholder="Email" />
+      <input id="password" type="password" placeholder="Password" />
+      <button id="loginBtn">Login</button>
+      <button id="signupBtn">Sign Up</button>
+    </section>
+
+    <!-- Timeline Screen -->
+    <section id="timelineSection" class="hidden">
+      <h2>Your Timeline</h2>
+
+      <div class="timeline-strip" id="timelineStrip">
+        <!-- Example cards -->
+        <div class="card">Moment 1</div>
+        <div class="card">Moment 2</div>
+        <div class="card">Moment 3</div>
+      </div>
+
+      <button id="addEntryBtn" class="fab">+</button>
+    </section>
+  </main>
+
+  <script type="module" src="index.js"></script>
+</body>
+</html>
